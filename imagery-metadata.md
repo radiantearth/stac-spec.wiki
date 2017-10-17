@@ -49,7 +49,9 @@ If at least a couple people could dive deep on what linked data in general and J
 ### Participants
  
 Paul Smith, Harris
+
 Rob Emanuele, Azavea / GeoTrellis
+
 Nate Smith, HOT / OAM
  
 Notes (link to etherpad)
